@@ -1,5 +1,5 @@
 /* 지콩 비서실 - 오프라인/설치 지원 서비스 워커 */
-const CACHE = "jikong-office-v1";
+const CACHE = "jikong-office-v2";
 const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png"];
 
 self.addEventListener("install", (event) => {
